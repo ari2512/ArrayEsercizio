@@ -104,6 +104,36 @@ namespace ArrayEsercizio
 
             label10.Text = media.ToString("F2");
         }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            double[] saldoConto = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+            string[] Cognome = { "Rossi", "Bianchi", "Belli", "Dotti", "Merli", "Zeri", "Botti" };
+            string[] numeroConto = { "11264, 99780, 00342, 03419, 34562, 09887, 02341" };
+            string[] nomCopy = (string[])Cognome.Clone();
+            double[] saldiCopy = (double[])saldoConto.Clone();
+            for (int i = 0; i < saldiCopy.Length; i++)
+            {
+                for (int j = i + 1; j < saldiCopy.Length; j++)
+                {
+                    if (saldiCopy[i] > saldiCopy[j])
+                    {
+                        double tempoSaldo = saldiCopy[i];
+                        saldiCopy[i] = saldiCopy[j];
+                        saldiCopy[j] = tempoSaldo;
+
+                        string tempCognome = nomCopy[i];
+                        nomCopy[i] = nomCopy[j];
+                        nomCopy[j] = tempCognome;
+                    }
+                }
+            }
+            label11.Text = "";
+            for (int i = 0; i < nomCopy.Length; i++)
+            {
+                label11.Text += nomCopy[i].ToString() + "\n";
+            }
+        }
     }
 }
         
