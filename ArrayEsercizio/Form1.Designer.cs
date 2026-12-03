@@ -56,7 +56,7 @@
             // listBox1
             // 
             this.listBox1.FormattingEnabled = true;
-            this.listBox1.Location = new System.Drawing.Point(12, 28);
+            this.listBox1.Location = new System.Drawing.Point(13, 29);
             this.listBox1.Name = "listBox1";
             this.listBox1.Size = new System.Drawing.Size(118, 121);
             this.listBox1.TabIndex = 9;
