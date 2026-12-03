@@ -134,6 +134,16 @@ namespace ArrayEsercizio
                 label11.Text += nomCopy[i].ToString() + "\n";
             }
         }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            for (int i = 0; i < 7; i++)
+            {
+                listBox1.Items.Add(nome[i]);
+                listBox2.Items.Add(conto[i]);
+                listBox3.Items.Add(saldo[i]);
+            }
+        }
     }
 }
         
