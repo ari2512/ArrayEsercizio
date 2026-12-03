@@ -108,7 +108,7 @@ namespace ArrayEsercizio
         private void button6_Click(object sender, EventArgs e)
         {
             double[] saldoConto = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
-            string[] Cognome = { "Rossi", "Bianchi", "Belli", "Dotti", "Merli", "Zeri", "Botti" };
+            string[] Cognome = { "ROSSI", "BIANCHI", "BELLI", "DOTTI", "MERLI", "ZERI", "BOTTI" };
             string[] numeroConto = { "11264, 99780, 00342, 03419, 34562, 09887, 02341" };
             string[] nomCopy = (string[])Cognome.Clone();
             double[] saldiCopy = (double[])saldoConto.Clone();
