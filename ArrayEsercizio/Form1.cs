@@ -17,6 +17,9 @@ namespace ArrayEsercizio
         {
             InitializeComponent();
         }
+        
+
+
         string[] nome = new string[] { "ROSSI MARIO", "BIANCHI LUIGI", "BELLI GIULIA", "DOTTI FABIO", "MERLI GIANNA", "ZERI GIULIO", "BOTTI MARIA" };
         int[] conto = new int[] { 11264, 99780, 00342, 03419, 34562, 09887, 02341 };
         int[] saldo = new int[] { 11534, -2345, 3451, 127, 45673, -13, 3452 };
@@ -27,29 +30,47 @@ namespace ArrayEsercizio
         private void button4_Click_1(object sender, EventArgs e)
         {
 
-            string val = Convert.ToString(textBox2.Text);
-            for (int i = 0; i < 7; i++)
+            if (string.IsNullOrWhiteSpace(textBox2.Text))
             {
-                if (val == nome[i])
+                MessageBox.Show("Inserire i parametri", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return; 
+            }
+            else
+            {
+                string val = Convert.ToString(textBox2.Text);
+                for (int i = 0; i < 7; i++)
                 {
-                    label3.Text = Convert.ToString(conto[i]);
-                    label1.Text = Convert.ToString(saldo[i]);
+                    if (val == nome[i])
+                    {
+                        label3.Text = Convert.ToString(conto[i]);
+                        label1.Text = Convert.ToString(saldo[i]);
 
+                    }
                 }
             }
+                
         }
 
         private void button5_Click_1(object sender, EventArgs e)
         {
-            int n = Convert.ToInt32(textBox3.Text);
-            for (int i = 0; i < 7; i++)
+            if (string.IsNullOrWhiteSpace(textBox3.Text))
             {
-                if (n == conto[i])
+                MessageBox.Show("Inserire i parametri", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return; 
+            }
+            else
+            {
+                int n = Convert.ToInt32(textBox3.Text);
+                for (int i = 0; i < 7; i++)
                 {
-                    label6.Text = nome[i];
-                    label7.Text = Convert.ToString(saldo[i]);
+                    if (n == conto[i])
+                    {
+                        label6.Text = nome[i];
+                        label7.Text = Convert.ToString(saldo[i]);
+                    }
                 }
             }
+              
         }
 
         private void button1_Click(object sender, EventArgs e)
